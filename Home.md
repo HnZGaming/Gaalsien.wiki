@@ -25,7 +25,7 @@ We're here to enjoy building and surviving, a little bit of pew pew too.
 
 Don't miss out! Join our [Discord](https://discord.gg/up8hPVXQUJ) now :)
 
-## Wipe Info
+# Wipe Info
 
 |Last Wipe|Last Last Wipe|Last Last Last Wipe|Next Wipe|
 |--:|--:|--:|--:|
