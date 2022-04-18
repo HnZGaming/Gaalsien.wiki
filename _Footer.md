@@ -1,0 +1,1 @@
+Join [our Discord](https://discord.gg/up8hPVXQUJ) to ask any questions, or just hang out! We're a compound of various friend groups in the Southeast Asian region including Singapore, Taiwan, Philippine, Thailand, Indonesia, India, extending to Australia, Japan, etc. 
