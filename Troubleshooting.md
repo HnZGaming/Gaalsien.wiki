@@ -23,7 +23,7 @@ You're in the "Lobby" sector.
 
 ## Grids disappered
 
-See [Cleanup Conditions](#cleanup-conditions)
+See [Cleanup Conditions](#cleanup-conditions), otherwise report to the moderator team.
 
 ## Cannot place new blocks
 
