@@ -1,5 +1,3 @@
-# Nexus Server Sectoring
-
 We're running 3 sectors which share the same world data:
 
 | Name | Description |
