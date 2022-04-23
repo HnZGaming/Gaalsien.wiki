@@ -1,6 +1,6 @@
 # Troubleshooting
 
-### "Server is not responding"
+## "Server is not responding"
 
 1. [Join Discord](https://discord.gg/jAG5E7uz) and see if the server is actually running (ping @Admin if not running!)
 2. [Delete shader cache](https://steamcommunity.com/app/244850/discussions/6/144513248281506789/)
@@ -10,10 +10,16 @@
 6. [Verify Integrity of Game Files](https://i.imgur.com/rwydlBp.png)
 7. [Log out of Steam using "Change Account"](https://i.imgur.com/EotNoOi.png) then completely quit Steam before logging back in
 
-### Grids disappered
+## How to locate client logs
+
+1. Open `%appdata%/SpaceEngineers`
+2. Find a bunch of files like `SpaceEngineers_[date]_[time].log`
+3. Pick the latest one
+
+## Grids disappered
 
 See [Cleanup Conditions](#cleanup-conditions)
 
-### Cannot place new blocks
+## Cannot place new blocks
 
 See [Building Limits](#building-limits)
