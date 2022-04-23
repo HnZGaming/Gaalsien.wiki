@@ -23,3 +23,7 @@ See [Cleanup Conditions](#cleanup-conditions)
 ## Cannot place new blocks
 
 See [Building Limits](#building-limits)
+
+## Weapons/turrets don't seem to be working after crossing the sector border
+
+WeaponCore is known to malfunction after border-crossing. Press F5 to get it back working.
