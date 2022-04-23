@@ -1,5 +1,12 @@
 # Troubleshooting
 
+## Respawn menu only shows `START` and `Space Suit`
+
+You're in the "Lobby" sector. 
+
+1. Go ahead and spawn in `START`
+2. Stand on one of "spawn pads" located on the left/right isles.
+
 ## "Server is not responding"
 
 1. [Join Discord](https://discord.gg/jAG5E7uz) and see if the server is actually running (ping @Admin if not running!)
