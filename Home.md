@@ -24,7 +24,7 @@ Lived & Loved by Space Engineers from all over the SEA region:
 We're here to enjoy building and surviving, a little bit of pew pew too.
 
 * Be nice to everyone
-* Keep it safe for families, women and children to play with us
+* Keep it safe for families, women and children to play in the server
 * Have fun!
 
 Don't miss out! Join our [Discord](https://discord.gg/up8hPVXQUJ) now :)
