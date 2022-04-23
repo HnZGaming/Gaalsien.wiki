@@ -63,15 +63,16 @@ Forge can convert sources to techs. Spawns with boss NPCs.
 
 ![b](https://user-images.githubusercontent.com/5270319/164909589-5635aa69-0066-4b0a-928b-1e8c84922a89.jpg)
 
-Forge has 
+Forge has following "special" properties as a block:
 
-Forge is indestructible until following conditions are met:
-- Boss grid (or the forge block itself) is "towed" by player grids via connectors, merge blocks, landing gears, etc.
-- Boss grid's ownership has changed due to player's grinding & welding.
+* indestructible until "compromised" (*1)
+* will "vanish" when it enters a safe zone
 
-Forge will "vanish" when it enters a safe zone.
+(*1) -- "compromised" as following:
+- Grid (or the forge itself) is "towed" by player grids via connectors, merge blocks, landing gears, etc.
+- Grid's ownership has changed due to player's grinding & welding.
 
-Following NPC factions will spawn with forges:
+Forges spawn with following NPC:
 
 |Tier|Faction Tag(s)|Chance|
 |---|---|--:|
@@ -79,10 +80,14 @@ Following NPC factions will spawn with forges:
 |Rare|PEAVERS|50%|
 |Exotic|PORKS|100%|
 
-Following is the configuration of each "forge" block:
+Some other properties:
 
 |Tier|Use Per Block|Seconds Per Component|Broadcast (KM)|
 |---|--:|--:|--:|
 |Common|90|1.6|3|
 |Rare|60|3.3|3|
 |Exotic|30|5.0|infinite|
+
+## PvP
+
+Forges are the main point of PvP. See the PvP page for rules.
