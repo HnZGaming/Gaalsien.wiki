@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## Respawn menu only shows `START` and `Space Suit`
 
 You're in the "Lobby" sector. 
