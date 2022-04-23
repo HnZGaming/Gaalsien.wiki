@@ -33,6 +33,5 @@ There are "boss" NPCs too!
 * In case a "mistake" takes place, the admin will figure it out using backup saves.
 * Making "mistakes" multiple times is subject to a penalty.
 
-(\*): In case the boss/npc spawned next to a player's base/settlement & the player's turret AI starts engaging with the grid, resort to B.
+(\*): Resort to B in case the subject spawned next to a player's settlement & the auto-turret started blasting.
 
-This PvP mechanism/rules are experimental and subject to change.
