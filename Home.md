@@ -41,11 +41,15 @@ Don't miss out! Join our [Discord](https://discord.gg/up8hPVXQUJ) now :)
 * There are block limits.
 * Large ships are subject to relative max speed limit.
 
-# Server Health
+# Notable Mods
 
-We make great effort to keep the server playable. Link below is the health monitor:
-
-[![](https://i.imgur.com/MSRC5zX.png)](https://grafana.torchmonitor.net/d/EwB5Wpwnz/short-term-summary?orgId=6&refresh=1m)
+|Name|Description|
+|---|---|
+|[Faction Safe Zones](https://steamcommunity.com/sharedfiles/filedetails/?id=1507368483)|Protects your base from NPC/players when you're offline.|
+|[Build and Repair Systems](https://steamcommunity.com/workshop/filedetails/?id=2111073562)|Allows your grid to build & repair itself automatically.|
+|[Instant Projector](https://steamcommunity.com/workshop/filedetails/?id=2096677783)|Allows you to insta-build a complete grid from components.|
+|[Tiered Tech Blocks](https://steamcommunity.com/workshop/filedetails/?id=1682499145)|Makes your blocks perform better in exchange for rare components.|
+|[Relative Top Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1359618037)|Allows lightweight grids to go fast, otherwise slow.|
 
 # Moderation
 
@@ -58,14 +62,10 @@ Following actions are subject to punishment:
 * Spawn-killing new players
 * PvP outside the PvP rules (below)
 
-# Notable Mods
+# Server Health
 
-|Name|Description|
-|---|---|
-|[Faction Safe Zones](https://steamcommunity.com/sharedfiles/filedetails/?id=1507368483)|Protects your base from NPC/players when you're offline.|
-|[Build and Repair Systems](https://steamcommunity.com/workshop/filedetails/?id=2111073562)|Allows your grid to build & repair itself automatically.|
-|[Instant Projector](https://steamcommunity.com/workshop/filedetails/?id=2096677783)|Allows you to insta-build a complete grid from components.|
-|[Tiered Tech Blocks](https://steamcommunity.com/workshop/filedetails/?id=1682499145)|Makes your blocks perform better in exchange for rare components.|
-|[Relative Top Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1359618037)|Allows lightweight grids to go fast, otherwise slow.|
+We make great effort to keep the server playable. Link below is the health monitor:
+
+[![](https://i.imgur.com/MSRC5zX.png)](https://grafana.torchmonitor.net/d/EwB5Wpwnz/short-term-summary?orgId=6&refresh=1m)
 
 For more information & rules, browse other pages from the right hand side menu.
