@@ -23,6 +23,10 @@ Lived & Loved by Space Engineers from all over the SEA region:
 
 We're here to enjoy building and surviving, a little bit of pew pew too.
 
+* Be nice to everyone
+* Keep it safe for families, women and children to play with us
+* Have fun!
+
 Don't miss out! Join our [Discord](https://discord.gg/up8hPVXQUJ) now :)
 
 # Wipe Info
@@ -41,13 +45,18 @@ Don't miss out! Join our [Discord](https://discord.gg/up8hPVXQUJ) now :)
 
 We make great effort to keep the server playable. Link below is the health monitor:
 
-[![](https://i.imgur.com/MSRC5zX.png)](https://guest-grafana.torchmonitor.net/d/9UUUl7pGk/short-term-monitor?from=now-3h&orgId=6&refresh=1m&to=now)
+[![](https://i.imgur.com/MSRC5zX.png)](https://grafana.torchmonitor.net/d/EwB5Wpwnz/short-term-summary?orgId=6&refresh=1m)
 
 # Moderation
 
 * Type “@ryo” whenever you need immediate help.
-* For feature requests, please write in `#moderation` channal.
-* __No DM!__
+* For feature requests and anything related to moderation, ping us in `#moderation` channal.
+
+Following actions are subject to punishment:
+
+* Manipulating assets of random players
+* Spawn-killing new players
+* PvP outside the PvP rules (below)
 
 # Notable Mods
 
