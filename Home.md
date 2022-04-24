@@ -60,7 +60,7 @@ Following actions are subject to punishment:
 
 * Manipulating assets of random players
 * Spawn-killing new players
-* PvP outside the PvP rules (below)
+* PvP outside [PvP rules](https://github.com/HnZGaming/Gaalsien/wiki/PvE-&-PvP)
 
 # Server Health
 
