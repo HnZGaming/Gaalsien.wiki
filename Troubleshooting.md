@@ -1,3 +1,9 @@
+## How to locate client logs
+
+1. Open `%appdata%/SpaceEngineers`
+2. Find a bunch of files like `SpaceEngineers_[date]_[time].log`
+3. Pick the latest one
+
 ## Respawn menu only shows `START` and `Space Suit`
 
 You're in the "Lobby" sector. 
@@ -24,12 +30,6 @@ Otherwise (or if that didn't help),
 5. [Clear download cache](https://help.steampowered.com/en/faqs/view/6AD7-820D-8BE5-E51F)
 6. [Verify Integrity of Game Files](https://i.imgur.com/rwydlBp.png)
 7. [Log out of Steam using "Change Account"](https://i.imgur.com/EotNoOi.png) then completely quit Steam before logging back in
-
-## How to locate client logs
-
-1. Open `%appdata%/SpaceEngineers`
-2. Find a bunch of files like `SpaceEngineers_[date]_[time].log`
-3. Pick the latest one
 
 ## Grids disappered
 
