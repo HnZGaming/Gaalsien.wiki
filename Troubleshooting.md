@@ -11,9 +11,9 @@ If you're stuck when moving from one sector to another, try direct-connecting th
 
 |Sector|IP:Port|
 |---|---|
-|Lobby|steam://connect/139.99.125.210:27016|
-|Space|steam://connect/139.99.125.210:27017|
-|Earth|steam://connect/139.99.125.210:27018|
+|Lobby|[139.99.125.210:27016](steam://connect/139.99.125.210:27016)|
+|Space|[139.99.125.210:27017](steam://connect/139.99.125.210:27017)|
+|Earth|[139.99.125.210:27018](steam://connect/139.99.125.210:27018)|
 
 Otherwise (or if that didn't help),
 
