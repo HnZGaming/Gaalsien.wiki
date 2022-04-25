@@ -7,6 +7,16 @@ You're in the "Lobby" sector.
 
 ## "Server is not responding"
 
+If you're stuck when moving from one sector to another, try direct-connecting the sector server:
+
+|Sector|IP:Port|
+|---|---|
+|Lobby|steam://connect/139.99.125.210:27016|
+|Space|steam://connect/139.99.125.210:27017|
+|Earth|steam://connect/139.99.125.210:27018|
+
+Otherwise (or if that didn't help),
+
 1. [Join Discord](https://discord.gg/jAG5E7uz) and see if the server is actually running (ping @Admin if not running!)
 2. [Delete shader cache](https://steamcommunity.com/app/244850/discussions/6/144513248281506789/)
 3. [Make sure Steam is set to allow downloads during gameplay](https://i.imgur.com/ew5m6jP.png)
