@@ -5,7 +5,7 @@ We have a system that collects all player stores in the world and sends out the 
 * Data is synchronized across sectors. You'll see the Earth server's stores from the Space server's panels.
 * NPC store blocks will not be listed.
 * You'll still need to get to the store block in order to do the trading.
-* Panels won't show you the exact location of the store (for obvious reason) so you'll probably need to coordinate with the owner first.
+* Panels won't show you the exact location of the store. You'll probably have to coordinate with the owner.
 * Future development will make it even easier to trade.
 
 ![image](https://user-images.githubusercontent.com/5270319/165592841-bd15ae59-6d3b-4f47-b1c8-e4200c892bd4.png)
