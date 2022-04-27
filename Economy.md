@@ -17,3 +17,8 @@ To see all "orders",
 ```
 
 ![image](https://user-images.githubusercontent.com/5270319/165592377-733e6e23-17a4-43b7-a380-64412c9b05df.png)
+
+Note:
+
+* It may take some time to load up the data.
+* Data comes from all sectors.
