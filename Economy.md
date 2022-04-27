@@ -4,7 +4,7 @@ We have a system that collects all player stores in the world and sends out the 
 
 * Data is synchronized across sectors. You'll see the Earth server's stores from the Space server's panels.
 * NPC store blocks will not be listed.
-* You still need to manually coordinate the deal and meet up in order to trade.
+* You'll still need to manually coordinate the deal and meet up.
 * Future development will make it even easier to trade.
 
 ![image](https://user-images.githubusercontent.com/5270319/165592841-bd15ae59-6d3b-4f47-b1c8-e4200c892bd4.png)
