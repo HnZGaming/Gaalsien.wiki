@@ -5,16 +5,17 @@ We have [MES](https://steamcommunity.com/workshop/filedetails/?id=1521905890)-ba
 * Spawns around “online” players
 * Actively preys on players (*1)
 * Gets stronger with players (*2)
-* Possesses lootable cargo containers (*3)
+* Possesses lootable cargo containers
+* There are "boss" NPCs (*3)
 
 Notes (*):
 1. Most of NPC are passive fly-by.
 2. Bigger NPCs will spawn around bigger player bases.
-3. See Tiered Tech Blocks page.
+3. See [Tiered Tech Blocks page](https://github.com/HnZGaming/Gaalsien/wiki/Tiered-Tech-Blocks).
 
-There are "boss" NPCs too!
+## PvP Rules
 
-## PvP
+We're "peaceful" people in general but some of you want to see blood.
 
 * A: Clear intent. Players can open fire without a prior notion
 * B: Unclear intent. Players MUST communicate before engaging
