@@ -4,7 +4,7 @@ You can display the list of store blocks and item offers/orders in the whole wor
 
 ## Installation
 
-Write the command in the custom data.
+Write the command in the panel block's **custom data**.
 
 To see all "offers",
 
@@ -34,3 +34,13 @@ Place your own store block to show your offers/orders to other players.
 |`-e`|`-excluded`|List of player names|x|`-e "ryo" "baba booey"`|Don't show offers/orders from specific players|
 
 Example: `!stores -t Offer -e ryo "baba booey" -l 12`
+
+## Commands
+
+Type following commands in the **game chat**.
+
+|Command|Description|
+|---|---|
+|`!stores commands`|Show available commands|
+|`!stores help`|Show the help page|
+|`!stores items`|Show all offers/orders in the world|
