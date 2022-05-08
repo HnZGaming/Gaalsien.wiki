@@ -21,7 +21,7 @@ We're "peaceful" people in general but some of you want to see blood.
 * B: Unclear intent. Players MUST communicate before engaging
 * C: No intent. No offense allowed.
 
-|Type(A/B)|Action|
+|Category|Action|
 |:-:|---|
 |A|Engaged with a grid that's holding a forge block (\*)|
 |A|Consuming a forge block|
