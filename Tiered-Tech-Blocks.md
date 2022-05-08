@@ -85,11 +85,11 @@ Bosses/Forge will broadcast their location to players in the world.
 
 ### Block invincibility & exceptions
 
-Block is immune to mechanical damage so that you can safely shoot missiles at the boss grid.
-
-Block will start taking damage when it's "compromised":
+Block is immune to mechanical damage, but will start taking damage when it's "compromised":
 - Grid is "towed" by player grids via connectors, merge blocks, landing gears, etc.
 - Grid's ownership has changed (due to player's grinding & welding).
+
+Block will delete itself in a safe zone.
 
 Block will destroy itself when it's "used up". Block can forge a limited number of techs:
 
@@ -101,4 +101,4 @@ Block will destroy itself when it's "used up". Block can forge a limited number 
 
 ## PvP
 
-Forges are the main point of PvP. See the PvP page for rules.
+Forges are the main point of PvP. See [the PvP page](https://github.com/HnZGaming/Gaalsien/wiki/PvE-&-PvP) for rules.
