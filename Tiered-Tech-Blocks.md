@@ -63,30 +63,41 @@ Forge can convert sources to techs. Spawns with boss NPCs.
 
 ![b](https://user-images.githubusercontent.com/5270319/164909589-5635aa69-0066-4b0a-928b-1e8c84922a89.jpg)
 
-Forge has following "special" properties as a block:
+### Bosses
 
-* indestructible until "compromised" (*1)
-* will "vanish" when it enters a safe zone
+Block will spawn with following Boss NPCs:
 
-(*1) -- "compromised" as following:
-- Grid (or the forge itself) is "towed" by player grids via connectors, merge blocks, landing gears, etc.
-- Grid's ownership has changed due to player's grinding & welding.
+|Tier|Faction Tag(s)|Location|
+|---|---|---|
+|Common|NORKS|Earth/Moon|
+|Rare|PEAVERS|Space|
+|Exotic|PORKS|Deep Space|
 
-Forges spawn with following NPC:
+### Broadcasting
 
-|Tier|Faction Tag(s)|Chance|Location|
-|---|---|--:|---|
-|Common|NORKS|10%|Earth/Moon|
-|Rare|PEAVERS|50%|Space|
-|Exotic|PORKS|100%|Deep Space|
+Bosses/Forge will broadcast their location to players in the world.
 
-Some other properties:
+|Tier|Broadcast (KM)|
+|---|--:|
+|Common|400|
+|Rare|Infinite|
+|Exotic|infinite|
 
-|Tier|Use Per Block|Seconds Per Component|Broadcast (KM)|
-|---|--:|--:|--:|
-|Common|90|1.6|3|
-|Rare|60|3.3|3|
-|Exotic|30|5.0|infinite|
+### Block invincibility & exceptions
+
+Block is immune to mechanical damage so that you can safely shoot missiles at the boss grid.
+
+Block will start taking damage when it's "compromised":
+- Grid is "towed" by player grids via connectors, merge blocks, landing gears, etc.
+- Grid's ownership has changed (due to player's grinding & welding).
+
+Block will destroy itself when it's "used up". Block can forge a limited number of techs:
+
+|Tier|Max Forge Count|
+|---|--:|
+|Common|90|
+|Rare|90|
+|Exotic|90|
 
 ## PvP
 
