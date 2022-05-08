@@ -74,11 +74,11 @@ Forge has following "special" properties as a block:
 
 Forges spawn with following NPC:
 
-|Tier|Faction Tag(s)|Chance|
-|---|---|--:|
-|Common|INCON, IMBER, PARALLAX|10%|
-|Rare|PEAVERS|50%|
-|Exotic|PORKS|100%|
+|Tier|Faction Tag(s)|Chance|Location|
+|---|---|--:|---|
+|Common|NORKS|10%|Earth/Moon|
+|Rare|PEAVERS|50%|Space|
+|Exotic|PORKS|100%|Deep Space|
 
 Some other properties:
 
