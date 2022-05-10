@@ -83,21 +83,21 @@ Bosses/Forge will broadcast their location to players in the world.
 |Rare|Infinite|
 |Exotic|infinite|
 
-### Block invincibility & exceptions
+### Block invincibility
 
-Block is immune to mechanical damage, but will start taking damage when it's "compromised":
-- Grid is "towed" by player grids via connectors, merge blocks, landing gears, etc.
-- Grid's ownership has changed (due to player's grinding & welding).
+Block is immune to mechanical damage, with exception:
+- Block will delete itself in a safe zone.
+- Block will destroy itself when it's "used up" (*1). 
 
-Block will delete itself in a safe zone.
-
-Block will destroy itself when it's "used up". Block can forge a limited number of techs:
+(*1) -- Block can forge a limited number of techs:
 
 |Tier|Max Forge Count|
 |---|--:|
 |Common|90|
 |Rare|90|
 |Exotic|90|
+
+NOTE forge blocks can be used an "infinite shield" and the moderator team will delete any grids exploiting it that way.
 
 ## PvP
 
