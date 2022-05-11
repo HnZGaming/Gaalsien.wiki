@@ -66,6 +66,6 @@ Following actions are subject to punishment:
 
 We make great effort to keep the server playable. Link below is the health monitor:
 
-[![](https://i.imgur.com/MSRC5zX.png)](https://grafana.torchmonitor.net/d/EwB5Wpwnz/short-term-summary?orgId=6&refresh=1m)
+[![](https://i.imgur.com/MSRC5zX.png)](https://guest-grafana.torchmonitor.net/d/9UUUl7pGk/short-term-monitor?orgId=6&refresh=1m&from=now-24h&to=now)
 
 For more information & rules, browse other pages from the right hand side menu.
