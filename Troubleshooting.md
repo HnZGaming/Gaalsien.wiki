@@ -13,6 +13,10 @@ You're in the "Lobby" sector.
 
 ## "Server is not responding"
 
+![image](https://user-images.githubusercontent.com/5270319/169655956-9030e579-f4af-4a74-9056-a165925882aa.png)
+
+If that didn't work:
+
 If you're stuck when moving from one sector to another, try direct-connecting the sector server:
 
 |Sector|IP:Port|
