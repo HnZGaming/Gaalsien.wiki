@@ -85,9 +85,11 @@ Bosses/Forge will broadcast their location to players in the world.
 
 ### Block invincibility
 
-Block is immune to mechanical damage, with exception:
-- Block will delete itself in a safe zone.
-- Block will destroy itself when it's "used up" (*1). 
+Block is immune to "mechanical" damage. This is to prevent losing forges during combat.
+ 
+- Block will delete itself when brought into a safe zone.
+- Block will delete itself when it's "used up" (*1). 
+- `!grind` command can grind down forges.
 
 (*1) -- Block can forge a limited number of techs:
 
