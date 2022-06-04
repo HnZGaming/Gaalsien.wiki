@@ -13,6 +13,11 @@ You're in the "Lobby" sector.
 
 ## "Server is not responding"
 
+Apply this client-side fix:
+https://wiki.sigmadraconis.games/doku.php?id=introduction:connection_issues#known_connection_bugs
+
+or
+
 ![image](https://user-images.githubusercontent.com/5270319/169655956-9030e579-f4af-4a74-9056-a165925882aa.png)
 
 If that didn't work:
