@@ -43,3 +43,14 @@ Following is some of general/typical measures to optimize your grids:
 * Programmable blocks. For [Isy's Inventory Manager script](https://steamcommunity.com/sharedfiles/filedetails/?id=1216126863), set the max ms to `0.05`.
 
 For technical details [see the GitHub page](https://github.com/HnZGaming/TorchAutoModerator).
+
+## Underground Police
+
+Following blocks will delete/explode when build/placed underground:
+
+* Beacons
+* Antennae
+* Turrets
+* Decoys
+
+These blocks would've been used to exploit the PvP/PvE systems underground.
