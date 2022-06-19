@@ -29,6 +29,16 @@ We're here to enjoy building and surviving, a little bit of pew pew too.
 
 Don't miss out! Join our [Discord](https://discord.gg/up8hPVXQUJ) now :)
 
+# Servers
+
+We have multiple worlds & you can jump from one to another via command `!sync jump`
+
+|Name|IP|Description|
+|---|---|---|
+|Gaalsien|[steam://139.99.125.210:27016](steam://139.99.125.210:27016)|Star System Vanila++|
+|Kaalel|[steam://139.99.125.210:27017](steam://139.99.125.210:27017)|Alkurah Star System + WaterMod|
+|Creative|[steam://139.99.125.210:27018](steam://139.99.125.210:27018)|Creative|
+
 # Wipe Info
 
 |Last Wipe|Last Last Wipe|Last Last Last Wipe|Next Wipe|
