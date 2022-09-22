@@ -25,7 +25,7 @@ You can only build certain blocks to certain numbers, so that everyone gets to p
 - for grids with 500+ blocks, up to 1x subpart block can be placed.
 - for grids with 1000+ blocks, no subpart blocks can be placed.
 
-Note that block limit is automatically enforced by the server; the game will prevent you from placing a new block if the limit is reached.
+There are several ways to bypass the block limit system (eg. connecting grids together as "cluster"), but that will result in a warning, removal of associated grids or other punishments.
 
 ## Auto Moderator
 
