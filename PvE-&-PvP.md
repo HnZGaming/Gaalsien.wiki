@@ -11,7 +11,7 @@ We have [MES](https://steamcommunity.com/workshop/filedetails/?id=1521905890)-ba
 Notes (*):
 1. Most of NPC are passive fly-by.
 2. Bigger NPCs will spawn around bigger player bases.
-3. See [Tiered Tech Blocks page](https://github.com/HnZGaming/Gaalsien/wiki/Tiered-Tech-Blocks).
+3. See [Tiered Tech Blocks & Forge page](https://github.com/HnZGaming/Gaalsien/wiki/Tiered-Tech-Blocks).
 
 ## PvP Rules
 
