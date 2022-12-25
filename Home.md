@@ -76,6 +76,6 @@ Following actions are subject to punishment:
 
 We make great effort to keep the server playable. Link below is the health monitor:
 
-[![](https://i.imgur.com/MSRC5zX.png)](https://guest-grafana.torchmonitor.net/d/9UUUl7pGk/short-term-monitor?orgId=6&refresh=1m&from=now-24h&to=now)
+[![](https://i.imgur.com/MSRC5zX.png)](http://15.235.160.97:3000/d/dfgvjid/gaalsien-health-dashboard?from=now-1h&to=now&orgId=1&refresh=1m)
 
 For more information & rules, browse other pages from the right hand side menu.
