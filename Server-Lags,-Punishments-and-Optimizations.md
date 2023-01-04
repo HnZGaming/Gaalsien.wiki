@@ -1,5 +1,7 @@
 This game is laggy and each individual player is requested to make common effort (or the server will be unplayable for everyone else).
 
+Following instructions may not be strictly enforced but requested by admins in case your grids are causing a noticeable lag. For rules that are enforced or built into the system, see [block limits](https://github.com/HnZGaming/Gaalsien/wiki/Building-Limits).
+
 ## Park your grid in the "station" mode.
 
 ![image](https://user-images.githubusercontent.com/5270319/210473038-91431541-2358-4999-8370-ab2a960c08f8.png)
@@ -35,7 +37,3 @@ Conveyor blocks count toward the server-side lag. The less "port" they have, the
 ## Use Tiered Tech Blocks.
 
 Tiered Tech Blocks perform better by the same number of blocks. [Instruction](https://github.com/HnZGaming/Gaalsien/wiki/Tiered-Tech-Blocks-&-Forge).
-
-## Other things
-
-Server makes its best effort to enforce some of these instructions; see the [block limits](https://github.com/HnZGaming/Gaalsien/wiki/Building-Limits).
