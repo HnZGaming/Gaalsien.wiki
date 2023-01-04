@@ -12,7 +12,7 @@ They will kill the server.
 
 ## Use less rotating blocks.
 
-Blocks like rotors, pistons and hinges are the nemesis of server performance. ESPECIALLY used in the same system (image below). Minimize the use if you can. 
+Blocks like rotors, pistons and hinges will choke the server ESPECIALLY used in the same system (image below). Minimize the use if you can. 
 
 ![image](https://user-images.githubusercontent.com/5270319/210473387-ce9e33c6-13b7-472a-ac0f-af60c540fa75.png)
 
