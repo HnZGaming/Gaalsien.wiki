@@ -35,15 +35,14 @@ We have multiple worlds & you can jump from one to another via command `!sync ju
 
 |Name|IP|Description|
 |---|---|---|
-|Gaalsien|[steam://139.99.125.210:27016](steam://139.99.125.210:27016)|Star System Vanila++|
-|Kaalel|[steam://139.99.125.210:27017](steam://139.99.125.210:27017)|Alkurah Star System + WaterMod|
-|Creative|[steam://139.99.125.210:27018](steam://139.99.125.210:27018)|Creative|
+|Gaalsien|[steam://15.235.160.97:27016](steam://15.235.160.97:27019)|Star System Vanila++|
+|Creative|[steam://15.235.160.97:27018](steam://15.235.160.97:27018)|Creative|
 
 # Wipe Info
 
 |Last Wipe|Last Last Wipe|Last Last Last Wipe|Next Wipe|
 |--:|--:|--:|--:|
-|2022.3.24|2021.11.10|2021.7.30|No ETA|
+|2022.12.10|2022.3.24|2021.11.10|No ETA|
 
 # Important Notice
 
