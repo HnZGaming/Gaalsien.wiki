@@ -1,6 +1,6 @@
 This game is laggy and each individual player is requested to make common effort (or the server will be unplayable for everyone else).
 
-Following instructions may not be strictly enforced but requested by admins in case your grids are causing a noticeable lag. For rules that are enforced see [block limits](https://github.com/HnZGaming/Gaalsien/wiki/Building-Limits).
+Following instructions may not be strictly enforced but requested by admins in case your grids are causing a noticeable lag. For "enforced" rules, see [block limits](https://github.com/HnZGaming/Gaalsien/wiki/Building-Limits).
 
 ## Park your grid in the "station" mode.
 
