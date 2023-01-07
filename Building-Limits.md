@@ -5,7 +5,7 @@ You can only build certain blocks to certain numbers, so that everyone gets to p
 |Category|Blocks|Per player|Per grid
 |---|---|---:|---:|
 |All Blocks|All Blocks|20,000|15,000|
-|Subparts|Pistons + Rotors + Hinges|-|2 (\*)|
+|Subparts|Pistons + Rotors + Hinges|-|2 (\*1)|
 |Assemblers|All Assemblers|10|-|
 |Refineries|All Refineries|10|-|
 |Production|Assemblers + Refineries + Generators|-|16|
@@ -17,13 +17,16 @@ You can only build certain blocks to certain numbers, so that everyone gets to p
 |Reactors|All Reactors|-|10|
 |Batteries|All Batteries|-|36|
 |Gravity|All Gravity-Generating Blocks|-|3|
+|Junctions|Junction Conveyors(\*2)|50|
 
 * Programmable blocks will "overheat" if the computation takes 0.35ms per frame.
 * Type `!blocklimit mylimit` to see your status.
 
-(\*): Subparts have additional conditions due to the game's physics performance issue:
+(\*1): Subparts have additional conditions due to the game's physics performance issue:
 - for grids with 500+ blocks, up to 1x subpart block can be placed.
 - for grids with 1000+ blocks, no subpart blocks can be placed.
+
+(\*2): Junction conveyors are the block with 6 ports, which usually come en masse with workshop BPs.
 
 These limits exist for obvious reasons. There are several ways to "cheat" the system (eg. connecting grids together as "cluster"), but that will result in a warning, removal of associated grids or other punishments.
 
