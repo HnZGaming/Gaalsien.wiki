@@ -72,7 +72,7 @@ Following actions are subject to punishment:
 
 # Server Health
 
-We make great effort to keep the server playable. Link below is the health monitor:
+We work hard to keep the server playable. Link below is the health monitor:
 
 [![](https://i.imgur.com/MSRC5zX.png)](http://15.235.160.97:3000/d/dfgvjid/gaalsien-health-dashboard?from=now-1h&to=now&orgId=1&refresh=1m)
 
