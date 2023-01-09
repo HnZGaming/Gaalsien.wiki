@@ -62,8 +62,7 @@ We have multiple worlds & you can jump from one to another via command `!sync ju
 
 # Moderation
 
-* Type “@ryo” whenever you need immediate help.
-* For feature requests and anything related to moderation, ping us in `#moderation` channal.
+For feature requests or anything related to moderation, ping us in `#moderation` channal on discord.
 
 Following actions are subject to punishment:
 
