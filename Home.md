@@ -47,7 +47,7 @@ We have multiple worlds & you can jump from one to another via command `!sync ju
 # Important Notice
 
 * You cannot build underground.
-* There are block limits.
+* There are block limits; [see the list](https://github.com/HnZGaming/Gaalsien/wiki/Building-Limits).
 * Large ships are subject to relative max speed limit.
 
 # Notable Mods
