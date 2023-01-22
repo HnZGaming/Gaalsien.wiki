@@ -45,7 +45,7 @@ Drop rate from NPC:
 
 |Tier|Chance|Min Amount|Max Amount|
 |---|--:|--:|--:|
-|Common|15%|6|40|
+|Common|15%|6|20|
 |Rare|15%|3|20|
 |Exotic|15%|2|10|
 
