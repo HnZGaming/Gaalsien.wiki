@@ -38,6 +38,8 @@ We have multiple worlds & you can jump from one to another via command `!sync ju
 |Gaalsien|[steam://15.235.160.97:27019](steam://15.235.160.97:27019)|Star System Vanila++|
 |Creative|[steam://15.235.160.97:27018](steam://15.235.160.97:27018)|Creative|
 
+Note that the creative server wipes every restart. Password is `hnz`.
+
 # Wipe Info
 
 |Last Wipe|Last Last Wipe|Last Last Last Wipe|Next Wipe|
