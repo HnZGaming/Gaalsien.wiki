@@ -34,6 +34,8 @@ where,
 * Category B: Unclear intent. Players MUST communicate before engaging
 * Category C: No intent. No offense allowed.
 
+Note,
+
 * In case you can't figure out your situation, please resort to B and try to land on C.
 * In case a "mistake" takes place, the admin will figure it out using backup saves.
 * Making "mistakes" multiple times is subject to a penalty.
