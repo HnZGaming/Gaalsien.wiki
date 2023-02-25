@@ -17,9 +17,7 @@ Notes (*):
 
 We're "peaceful" people in general but some of you want to see blood.
 
-* A: Clear intent. Players can open fire without a prior notion
-* B: Unclear intent. Players MUST communicate before engaging
-* C: No intent. No offense allowed.
+See the following chart to determine when/who you can engage in PvP:
 
 |Category|Action|
 |:-:|---|
@@ -30,9 +28,16 @@ We're "peaceful" people in general but some of you want to see blood.
 |B|Leaving the site without having engaged in the affair|
 |C|Any other situations|
 
+where,
+
+* Category A: Clear intent. Players can open fire without a prior notion
+* Category B: Unclear intent. Players MUST communicate before engaging
+* Category C: No intent. No offense allowed.
+
 * In case you can't figure out your situation, please resort to B and try to land on C.
 * In case a "mistake" takes place, the admin will figure it out using backup saves.
 * Making "mistakes" multiple times is subject to a penalty.
 
 (\*): Resort to B in case the subject spawned next to a player's settlement & the auto-turret started blasting.
 
+Rule of thumb is "Be nice" and "Have fun". You won't look good to the admins when your opponent is obviously not happy about what you're doing to them.
