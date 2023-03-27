@@ -44,7 +44,7 @@ Note that the creative server wipes every restart. Password is `hnz`.
 
 |Last Wipe|Last Last Wipe|Last Last Last Wipe|Next Wipe|
 |--:|--:|--:|--:|
-|2022.12.10|2022.3.24|2021.11.10|No ETA|
+|2023.3.28|2022.12.10|2022.3.24|No ETA|
 
 # Important Notice
 
