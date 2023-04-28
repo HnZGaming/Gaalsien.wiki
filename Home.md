@@ -79,6 +79,8 @@ Admins may restore player assets (grids etc) that have been lost due to game bug
 * Damage due to player errors; e.g. client network disconnection, failing to secure grids on server restart, etc.
 * Damage due to making your faction "public" or unintentionally inviting random players into your faction.
 
+Please note that your backup requests may be rejected for any reasons that are not listed above.
+
 # Server Health
 
 We work hard to keep the server playable. Link below is the health monitor:
