@@ -22,7 +22,7 @@ Instant Projector perform significant less server-side computation. See [the mod
 
 ## Use less conveyor blocks.
 
-Each conveyor/production block has "ports" (the yellow part) which are open to other blocks to form a conveyor network. The less "ports", the less server-side computation takes place in the conveyor network. Simply think of your grid's computation intensity as following:
+Each conveyor/production block has "ports" (the yellow part) which are open to other blocks to form a conveyor network. The less "ports", the less server-side computation takes place in the conveyor network. Simply think of it as following:
 
 ```
 C roughly equals to N times Q, where
