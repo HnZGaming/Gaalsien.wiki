@@ -1,30 +1,42 @@
-This game is laggy and each individual player is requested to make common effort (or the server will be unplayable for everyone else).
+Space Engineers is a laggy game by its nature and it's part your responsibility to optimize your grids so that the other players can play the game lag-free. Here I'm listing up some of basic tips that you can easily apply to your gameplay, which are not enforced, but recommended nonetheless. For "enforced" tips (a.k.a. "rules"), see [block limits](https://github.com/HnZGaming/Gaalsien/wiki/Building-Limits).
 
-Following instructions may not be strictly enforced but requested by admins in case your grids are causing a noticeable lag. For "enforced" rules, see [block limits](https://github.com/HnZGaming/Gaalsien/wiki/Building-Limits).
+## Make your grid "station" instead of "ship".
 
-## Park your grid in the "station" mode.
+Grids can be in either station mode or ship mode. Stations cannot move unlike ships, but they perform less physics computation in the server. You can toggle the mode on/off from the info tab. You should keep your grids in the station mode whenever they're not moving.
 
 ![image](https://user-images.githubusercontent.com/5270319/210473038-91431541-2358-4999-8370-ab2a960c08f8.png)
+
+## Use less rotating blocks.
+
+Blocks like rotors, pistons and hinges perform a lot of physics computation in the server, especially when they're acting in the same grid group (image below). The block limiter enforces minimum use of them per grid.
+
+![image](https://user-images.githubusercontent.com/5270319/210473387-ce9e33c6-13b7-472a-ac0f-af60c540fa75.png)
 
 ## Don't use multiple BARS blocks in an overlapping area.
 
 They will kill the server.
 
-## Use less rotating blocks.
+## Use Instant Projector instead of BARS.
 
-Blocks like rotors, pistons and hinges will choke the server ESPECIALLY used in the same system (image below). Minimize the use if you can. 
-
-![image](https://user-images.githubusercontent.com/5270319/210473387-ce9e33c6-13b7-472a-ac0f-af60c540fa75.png)
-
-## Use Instant Projectr over BARS.
-
-Instant Projector allows you to insta-build your blueprint. You should use Instant Projector whenever possible.
-
-See [the mod page](https://steamcommunity.com/sharedfiles/filedetails/?id=2096677783) for instructions.
+Instant Projector perform significant less server-side computation. See [the mod page](https://steamcommunity.com/sharedfiles/filedetails/?id=2096677783) for how to use them.
 
 ## Use less conveyor blocks.
 
-Conveyor blocks count toward the server-side lag. The less "port" they have, the better for the server; make use of modded conveyor blocks:
+Each conveyor/production block has "ports" (the yellow part) which are open to other blocks to form a conveyor network. The less "ports", the less server-side computation takes place in the conveyor network. You think simply think of your grid's computation intensity as following:
+
+```
+C roughly equals to N times Q, where
+C -- Server-side computation performed in the conveyor network
+N -- Number of "ports" that exist in the conveyor network
+Q -- Number of queries that are performed by functional blocks in the conveyor network 
+```
+
+Generally you'd want to reduce the number of conveyors as well as production blocks, as following:
+
+* Use longer tubes such as 5x1 instead of 1x1.
+* Use the modded blocks instead of vanilla conveyor junctions (list below).
+* Detach inactive grids from a large conveyor network.
+* Use [Tiered blocks](https://github.com/HnZGaming/Gaalsien/wiki/Tiered-Tech-Blocks-&-Forge).
 
 |Block|Port|Good?|
 |--|--|--|
@@ -33,7 +45,3 @@ Conveyor blocks count toward the server-side lag. The less "port" they have, the
 |Straight Conveyor Armor|2|o|
 |T Conveyor Armor|3|o|
 |Long Conveyor Tube|2|o|
-
-## Use Tiered Tech Blocks.
-
-Tiered Tech Blocks perform better by the same number of blocks. [Instruction](https://github.com/HnZGaming/Gaalsien/wiki/Tiered-Tech-Blocks-&-Forge).
