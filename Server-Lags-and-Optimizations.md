@@ -36,7 +36,7 @@ Generally you'd want to reduce the number of conveyors as well as production blo
 * Use longer tubes such as 5x1 instead of 1x1.
 * Use the modded blocks instead of vanilla conveyor junctions (list below).
 * Detach inactive grids from a large conveyor network.
-* Use [Tiered blocks](https://github.com/HnZGaming/Gaalsien/wiki/Tiered-Tech-Blocks-&-Forge) to minimize the number of queries yet perform more work.
+* Use [Tiered blocks](https://github.com/HnZGaming/Gaalsien/wiki/Tiered-Tech-Blocks-&-Forge) to minimize the number of queries yet get more work done.
 
 |Block|Port|Good?|
 |--|--|--|
