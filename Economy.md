@@ -1,5 +1,7 @@
 You can display the list of store blocks and item offers/orders in the whole world.
 
+Git repo: https://github.com/ryo0ka/TorchTradeBlocks
+
 ![image](https://user-images.githubusercontent.com/5270319/165592841-bd15ae59-6d3b-4f47-b1c8-e4200c892bd4.png)
 
 ## Installation
