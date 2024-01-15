@@ -28,7 +28,7 @@ You can only build certain blocks to certain numbers, so that everyone gets to p
 
 (\*2): Junction conveyors are the block with 6 ports, which usually come en masse with workshop BPs.
 
-These limits exist for obvious reasons. There are several ways to "cheat" the system (eg. connecting grids together as "cluster"), but that will result in a warning, removal of associated grids or other punishments.
+These limits exist for performance reasons. There are several ways to "cheat" the system (eg. connecting grids together as "cluster"), but that will result in a warning, removal of associated grids or other punishments.
 
 ## Auto Moderator
 
