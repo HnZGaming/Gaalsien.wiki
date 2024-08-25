@@ -83,8 +83,8 @@ Please note that your backup requests may be rejected for any reasons that are n
 
 # Server Health
 
-We work hard to keep the server playable. Link below is the health monitor:
+We work hard to keep the server playable. Click the image below:
 
-[![](https://i.imgur.com/MSRC5zX.png)](http://15.235.160.97:3000/d/dfgvjid/gaalsien-health-dashboard?from=now-1h&to=now&orgId=1&refresh=1m)
+[![](https://i.imgur.com/MSRC5zX.png)](https://hnz.ngrok.app/public-dashboards/863da0b6ef5c4ba99f610736315815b2?orgId=1)
 
 For more information & rules, browse other pages from the right hand side menu.
