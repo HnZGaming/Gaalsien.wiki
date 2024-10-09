@@ -40,6 +40,8 @@ Various hostility of NPC ships spawn around players, which are free to loot as l
 
 ## Bosses
 
+Bosses possess some significant number of tech comps.
+
 |Tier|Faction Tag(s)|Location|
 |---|---|---|
 |Common|NORKS|Planets|
