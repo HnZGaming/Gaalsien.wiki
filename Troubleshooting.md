@@ -14,7 +14,7 @@ You're in the "Lobby" sector.
 ## "Server is not responding"
 
 Apply this client-side fix:
-https://wiki.sigmadraconis.games/doku.php?id=introduction:connection_issues#known_connection_bugs
+https://wiki.sigmadraconis.games/en/support (find "Space Engineers Known Connection Bugs")
 
 or
 
