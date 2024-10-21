@@ -38,12 +38,7 @@ Player grids will be automatically "shut off" if they're consuming excess server
 * Players will receive a warning before any of their grids are getting shut off
 * Players can profile themselves with the `!lag profile` command at any time
 
-Following is some of general/typical measures to optimize your grids:
-
-* Conveyor ports. Tubes (2x ports) are favorable to junctions (6x ports).
-* Gas-related blocks. Vents, generators, tanks, hydrogen thrusters.
-* Production blocks on a moving grid.
-* Programmable blocks. For [Isy's Inventory Manager script](https://steamcommunity.com/sharedfiles/filedetails/?id=1216126863), set the max ms to `0.05`.
+See [Server-Lags-and-Optimizations Page](https://github.com/HnZGaming/Gaalsien/wiki/Server-Lags-and-Optimizations) for general tips to optimize your grids.
 
 For technical details [see the GitHub page](https://github.com/HnZGaming/TorchAutoModerator).
 
