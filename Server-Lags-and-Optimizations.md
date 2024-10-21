@@ -45,3 +45,7 @@ Generally you'd want to reduce the number of conveyors as well as production blo
 |Straight Conveyor Armor|2|o|
 |T Conveyor Armor|3|o|
 |Long Conveyor Tube|2|o|
+
+# Common Programmable Block Scripts
+
+For [Isy's Inventory Manager script](https://steamcommunity.com/sharedfiles/filedetails/?id=1216126863), set the max ms to `0.05`.
