@@ -8,7 +8,6 @@ Player/NPC grids are subject to cleanup:
 |Less than 20 blocks, not powered|1km from players|every 20 minutes|
 |NPC ships in player ownership without name change|9km from players|every 20 minutes|
 |Random NPC ships/stations|9km from players|every 20 minutes|
-|Trader NPC stations|-|whenever something breaks|
 
 Note that these cleanup rules apply on every server reboot as well (6 hours).
 
