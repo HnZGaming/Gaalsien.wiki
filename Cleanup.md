@@ -6,8 +6,8 @@ Player/NPC grids are subject to cleanup:
 |Grids that belong to players who have been offline|~~15 days~~ Talk to admin|
 |Random NPC ships/stations|every reboot|
 |No custom name (eg. “Small Grid 9583”)|20 minutes, every reboot|
-|Less than 20 blocks, not powered, no beacons|20 minutes, every reboot|
-|NPC ships taken over by player without the name changed|20 minutes, every reboot|
+|Less than 20 blocks, not powered|20 minutes, every reboot|
+|NPC ships taken over by player without name change|20 minutes, every reboot|
 |Trader NPC stations|whenever something breaks|
 
 Feel free to ask moderators for the recovery of your grids.
