@@ -36,7 +36,7 @@ We have multiple worlds & you can jump from one to another via command `!sync ju
 |Name|IP|Description|
 |---|---|---|
 |Gaalsien|[steam://connect/51.79.231.49:27016](steam://connect/51.79.231.49:27016)|Star System Vanila++|
-|~~Creative~~|~~[steam://connect/51.79.231.49:27017](steam://connect/51.79.231.49:27017)~~|~~Creative~~|
+|Creative|[steam://connect/51.79.231.49:27017](steam://connect/51.79.231.49:27017)|Creative|
 
 Note that the creative server wipes every restart. Password is `hnz`.
 
