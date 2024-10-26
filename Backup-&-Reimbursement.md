@@ -31,7 +31,7 @@ In other words, "it is what it is"; following is a few examples:
 
 ### Server crash
 
-A small team of admins cannot reimburse for every player on every server crash. There are crashes that come with the vanilla game, which are bound to happen. Admin team is constantly inspecting and addressing the causes.
+A small team of admins cannot reimburse for every player on every server crash. There are "vanilla server crashes" which are just bound to happen, whatever we try. Admin team is constantly inspecting and addressing the causes.
 
 ### Server sim/network issues
 
