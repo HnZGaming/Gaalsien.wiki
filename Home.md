@@ -74,12 +74,7 @@ Following actions are subject to punishment:
 
 # Backup & Reimbursement
 
-Admins may restore player assets (grids etc) that have been lost due to game bugs or griefing. That said following cases (and other similar cases) are not covered:
-
-* Damage due to player errors; e.g. client network disconnection, failing to secure grids on server restart, etc.
-* Damage due to making your faction "public" or unintentionally inviting random players into your faction.
-
-Please note that your backup requests may be rejected for any reasons that are not listed above.
+Moved to [Page](https://github.com/HnZGaming/Gaalsien/wiki/Backup-&-Reimbursement).
 
 # Server Health
 
