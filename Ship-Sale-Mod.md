@@ -3,7 +3,10 @@
 
 Ship Sale Mod allows players to sell and buy ships.
 
-This is HNZ's original mod ([GitHub](https://github.com/HnZGaming/ShipSaleMod)), although probably implemented elsewhere million times.
+* [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3355403868)
+* [GitHub](https://github.com/HnZGaming/ShipSaleMod)
+
+This is HNZ's original mod, although likely implemented elsewhere million times.
 
 ## Goal
 
