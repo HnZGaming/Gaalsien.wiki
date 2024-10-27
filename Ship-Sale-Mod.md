@@ -39,13 +39,13 @@ Ship Sale Mod allows players to sell and buy ships.
 
 |Command|Message|Description|
 |:--|:--|:--|
-|`sell`|`Invalid Format for price`||
-|`sell`, `buy`, `view`, `cancel`|`Grid not found in visible range`||
-|`sell`, `buy`, `view`, `cancel`|`Grid not found`|Replication error|
-|`buy`|`Player not found`|Replication error|
-|`buy`|`Player account not found`|Replication error|
-|`sell`, `cancel`|`Grid not yours`||
-|`buy`, `view`|`Grid not on sale`||
-|`buy`|`Your own grid`||
-|`buy`|`Unowned grid`||
+|`sell`|`Invalid Format for price`|Price must be a positive integral number.|
+|`sell`, `buy`, `view`, `cancel`|`Grid not found in visible range`|No grid in the line of sight.|
+|`sell`, `buy`, `view`, `cancel`|`Grid not found`|Replication error.|
+|`buy`|`Player not found`|Replication error.|
+|`buy`|`Player account not found`|Replication error.|
+|`sell`, `cancel`|`Grid not yours`|Can't sell ships of other players.|
+|`buy`, `view`|`Grid not on sale`|Can only buy ships on sale.|
+|`buy`|`Your own grid`|Can't buy your own ships.|
+|`buy`|`Unowned grid`|Can't buy unowned ships.|
 |`buy`|`Insufficient balance`|You're broke!|
