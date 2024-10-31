@@ -11,8 +11,8 @@ Player/NPC grids are subject to cleanup:
 
 Note that these cleanup rules apply on every server reboot as well (6 hours).
 
-Feel free to ask moderators for the recovery of your grids.
-Note that we will NOT recover grids that meet the cleanup conditions above.
+Feel free to ask moderators for recovery of your grids.
+Note that grids that meet the cleanup conditions above will not be subject of recovery.
 
 ### Steps to secure a NPC grid upon takeover
 
