@@ -30,6 +30,10 @@ If that didn't work:
 6. [Verify Integrity of Game Files](https://i.imgur.com/rwydlBp.png)
 7. [Log out of Steam using "Change Account"](https://i.imgur.com/EotNoOi.png) then completely quit Steam before logging back in
 
+or the worst case:
+
+![image](https://github.com/user-attachments/assets/b2204a3a-7917-49f3-be44-7b1dbc15a9a4)
+
 Note that there might be a mod version mismatch in case some mod has updated after the last server reboot and your client has a newer version. Please ping the admin to reboot the server.
 
 ## Grids disappered
