@@ -13,7 +13,9 @@ You're in the "Lobby" sector.
 
 ## "Server is not responding"
 
-Apply this client-side fix:
+Give it 15 minutes of idle time then try reconnecting. Steam auth will invalidate your login status by then.
+
+If that didn't work, apply this client-side fix:
 https://wiki.sigmadraconis.games/en/support (find "Space Engineers Known Connection Bugs")
 
 or
