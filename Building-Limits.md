@@ -44,15 +44,16 @@ Following constructions may be swiftly removed by admins.
 
 ## Auto Moderator
 
-Player grids will be automatically "shut off" if they're consuming excess server resource beyond the threshold.
+Grids will be "shut off" as a preemptive measure for the server to prevent excess server resource use by a minority of big players.
 
 * All player grids are constantly monitored
 * Players will receive a warning before any of their grids are getting shut off
 * Players can profile themselves with the `!lag profile` command at any time
 
-See [Server-Lags-and-Optimizations Page](https://github.com/HnZGaming/Gaalsien/wiki/Server-Lags-and-Optimizations) for general tips to optimize your grids.
+Creative server allows you to paste in and profile a grid before you build it in the survival server.
+Note that there are per-grid and per-player measurements, both set to the same threshold, so the creative server doesn't guarantee your success unless you paste in all your existing grids along with the new grid.
 
-For technical details [see the GitHub page](https://github.com/HnZGaming/TorchAutoModerator).
+See [Server-Lags-and-Optimizations Page](https://github.com/HnZGaming/Gaalsien/wiki/Server-Lags-and-Optimizations) for general tips to optimize your grids. For technical details of the automod plugin, [see the GitHub page](https://github.com/HnZGaming/TorchAutoModerator).
 
 ## Underground Police
 
