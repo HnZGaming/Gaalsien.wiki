@@ -30,6 +30,18 @@ You can only build certain blocks to certain numbers, so that everyone gets to p
 
 These limits exist for performance reasons. There are several ways to "cheat" the system (eg. connecting grids together as "cluster"), but that will result in a warning, removal of associated grids or other punishments.
 
+## Anti-patterns
+
+Following constructions may be swiftly removed by admins.
+
+### Auto-rotating solar panels
+
+![image](https://github.com/user-attachments/assets/045f5920-63c4-43bd-a642-ce6060699245)
+
+### Multi-piston boring rigs
+
+![image](https://github.com/user-attachments/assets/182b829c-f801-47b4-89d6-775e4fee8cf4)
+
 ## Auto Moderator
 
 Player grids will be automatically "shut off" if they're consuming excess server resource beyond the threshold.
