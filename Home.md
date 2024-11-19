@@ -31,7 +31,7 @@ Don't miss out! Join our [Discord](https://discord.gg/up8hPVXQUJ) now :)
 
 # Servers
 
-We have multiple worlds & you can jump from one to another via command `!sync jump`
+We have multiple worlds & you can jump from one to another via command `!nexus lobby`
 
 |Name|IP|Description|
 |---|---|---|
