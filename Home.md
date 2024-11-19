@@ -33,13 +33,15 @@ Don't miss out! Join our [Discord](https://discord.gg/up8hPVXQUJ) now :)
 
 We have multiple worlds & you can jump from one to another via command `!nexus lobby`
 
-|Name|IP|Description|
-|---|---|---|
-|Lobby|[steam://connect/51.79.231.49:27016](steam://connect/51.79.231.49:27016)|Nexus lobby|
-|Gaalsien|[steam://connect/51.79.231.49:27017](steam://connect/51.79.231.49:27016)|Survival world|
-|Creative|[steam://connect/51.79.231.49:27018](steam://connect/51.79.231.49:27017)|Creative world|
+|Name|IP|Description|Password|
+|---|---|---|---|
+|Lobby|[steam://connect/51.79.231.49:27016](steam://connect/51.79.231.49:27016)|Nexus lobby||
+|Gaalsien|[steam://connect/51.79.231.49:27017](steam://connect/51.79.231.49:27016)|Survival world||
+|Creative|[steam://connect/51.79.231.49:27018](steam://connect/51.79.231.49:27017)|Creative world|`hnz`|
 
-Note that the creative server wipes every restart. Password is `hnz`.
+Note that the creative server wipes every restart.
+
+For more info on servers, see [Nexus page](https://github.com/HnZGaming/Gaalsien/wiki/Nexus).
 
 # Wipe Info
 
