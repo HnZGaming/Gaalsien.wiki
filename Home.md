@@ -39,9 +39,9 @@ We have the survival world and creative world.
 |Gaalsien|[steam://connect/51.79.231.49:27017](steam://connect/51.79.231.49:27016)|Survival world||
 |Creative|[steam://connect/51.79.231.49:27018](steam://connect/51.79.231.49:27017)|Creative world|`hnz`|
 
-Note that the creative server wipes every restart.
-
-For more info on servers, see [Servers page](https://github.com/HnZGaming/Gaalsien/wiki/Servers).
+* The creative server wipes everyday.
+* Type `!nexus lobby` to enter the lobby server from any other servers.
+* You will land on the lobby server when you log in for the first time, but will be automatically redirected to your last logged-off server when you log in other times.
 
 # Wipe Info
 
