@@ -31,7 +31,7 @@ Don't miss out! Join our [Discord](https://discord.gg/up8hPVXQUJ) now :)
 
 # Servers
 
-We have multiple worlds & you can jump from one to another via command `!nexus lobby`
+We have the survival world and creative world.
 
 |Name|IP|Description|Password|
 |---|---|---|---|
@@ -41,7 +41,7 @@ We have multiple worlds & you can jump from one to another via command `!nexus l
 
 Note that the creative server wipes every restart.
 
-For more info on servers, see [Nexus page](https://github.com/HnZGaming/Gaalsien/wiki/Nexus).
+For more info on servers, see [Servers page](https://github.com/HnZGaming/Gaalsien/wiki/Servers).
 
 # Wipe Info
 
