@@ -42,6 +42,7 @@ We have the survival world and creative world.
 * The creative server wipes everyday.
 * Type `!nexus lobby` to enter the lobby server from any other servers.
 * You will land on the lobby server when you log in for the first time, but will be automatically redirected to your last logged-off server when you log in other times.
+* Gaalsien is sectored to multiple servers and you get to seamlessly move between them. To minimize the loading time on transportation, consider installing the [Seamless client plugin](https://gridwerksgaming.com/seamless).
 
 # Wipe Info
 
