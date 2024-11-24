@@ -1,6 +1,6 @@
 ## PvE
 
-We have [MES](https://steamcommunity.com/workshop/filedetails/?id=1521905890)-based NPC system:
+Random NPC's spawn using [MES](https://steamcommunity.com/workshop/filedetails/?id=1521905890):
 
 * Spawns around “online” players
 * Actively preys on players (*1)
