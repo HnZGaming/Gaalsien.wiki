@@ -1,24 +1,24 @@
-## PvE
+## NPC Encounters (in Peaceful Sector)
 
-Random NPC's spawn using [MES](https://steamcommunity.com/workshop/filedetails/?id=1521905890):
+* Spawns around online players
+* Possesses loot in cargo containers
+* Bigger NPCs will spawn around bigger player bases
+* "Something Common" spawns on all planets
 
-* Spawns around “online” players
-* Actively preys on players (*1)
-* Gets stronger with players (*2)
-* Possesses lootable cargo containers
-* There are "boss" NPCs
+## NPC Encounters (in Lawless Sector)
 
-Notes (*):
-1. Most of NPC are passive fly-by.
-2. Bigger NPCs will spawn around bigger player bases.
+* Difficulty is maxed out
+* NPC will actively hunt players down
+* "Something Rare" and "Something Exotic" spawn every day
 
 ## PvP
 
-We have a dedicated PvP sector, where you get to pick a fight without any rules. Otherwise, you need to first talk with each other and set your own rules before engaging in PvP.
-
-Note that the PvP sector is bundled with boss spawns and it's ok to ambush people around the bosses.
-
 |Sector|Rule|
 |:--|:--|
-|Main|Requires agreement and arrangement from both parties.|
-|PvP/Boss|Lawless world.|
+|Peaceful Sector|Requires agreement and arrangement from both parties.|
+|Lawless Sector|Lawless.|
+
+### Static Drills
+
+Players are able to place down a "static drill" block, which mines up ores endlessly.
+You can also take over other players' static drills, if you want :)
