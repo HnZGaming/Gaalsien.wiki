@@ -46,6 +46,8 @@ We have the survival world and creative world.
 
 # Wipe Info
 
+Latest mods/configs: https://docs.google.com/spreadsheets/d/1SxTYQX7LOKmg-v5P3veHdr4vB0pfMTxLBEqr3bw4SyA/edit?usp=sharing
+
 |Next Wipe|Last Wipe|Last Last Wipe|Last Last Last Wipe|
 |--:|--:|--:|--:|
 |No ETA|2024.11.25|2024.10.3|2024.8.1|
