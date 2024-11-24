@@ -48,7 +48,7 @@ We have the survival world and creative world.
 
 |Next Wipe|Last Wipe|Last Last Wipe|Last Last Last Wipe|
 |--:|--:|--:|--:|
-|No ETA|2024.10.3|2024.8.1|2023.9.1|
+|2024.11.25|2024.10.3|2024.8.1|
 
 # Important Notice
 
