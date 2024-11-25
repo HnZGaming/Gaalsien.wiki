@@ -20,5 +20,5 @@
 
 ### Static Drills
 
-Players are able to place down a "static drill" block, which mines up ores endlessly.
+In the PvP sector, players can place down "static drill" blocks, which will excavate ores underneath endlessly.
 You can also take over other players' static drills, if you want :)
