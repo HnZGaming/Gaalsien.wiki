@@ -35,14 +35,10 @@ These limits exist for performance reasons. There are several ways to "cheat" th
 ## Anti-patterns
 
 Following constructions may be swiftly removed by admins.
-
-### Auto-rotating solar panels
-
-![image](https://github.com/user-attachments/assets/045f5920-63c4-43bd-a642-ce6060699245)
-
-### Multi-piston boring rigs
-
-![image](https://github.com/user-attachments/assets/182b829c-f801-47b4-89d6-775e4fee8cf4)
+|Description|Image|
+|:--|:--|
+|Auto-rotating solar panels|![image](https://github.com/user-attachments/assets/045f5920-63c4-43bd-a642-ce6060699245)|
+|Multi-piston boring rigs|![image](https://github.com/user-attachments/assets/182b829c-f801-47b4-89d6-775e4fee8cf4)|
 
 ## Auto Moderator
 
