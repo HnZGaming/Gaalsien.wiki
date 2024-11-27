@@ -1,6 +1,6 @@
-## Block Limiter
-
 You can only build certain blocks to certain numbers, so that everyone gets to play lag-free.
+
+## Block Limits (Main Sector)
 
 |Category|Blocks|Per player|Per grid
 |---|---|---:|---:|
@@ -18,6 +18,8 @@ You can only build certain blocks to certain numbers, so that everyone gets to p
 |Batteries|All Batteries|-|36|
 |Gravity|All Gravity-Generating Blocks|-|3|
 |Junctions|Junction Conveyors(\*2)|-|50|
+|Weapons|Any weapons|-|25|
+|Homing missile weapons|Missile turrets etc|-|5|
 
 * Programmable blocks will "overheat" if the computation takes 0.35ms per frame.
 * Type `!blocklimit mylimit` to see your status.
