@@ -11,6 +11,10 @@ You're in the "Lobby" sector.
 1. Go ahead and spawn in `START`
 2. Stand on one of "spawn pads" located on the left/right isles.
 
+## Crash on joining a server/sector
+
+Lower the graphics settings to the bottom & try again,
+
 ## "Server is not responding"
 
 Give it 15 minutes of idle time then try reconnecting. Steam auth will invalidate your login status by then.
