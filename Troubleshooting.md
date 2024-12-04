@@ -4,13 +4,6 @@
 2. Find a bunch of files like `SpaceEngineers_[date]_[time].log`
 3. Pick the latest one
 
-## Respawn menu only shows `START` and `Space Suit`
-
-You're in the "Lobby" sector. 
-
-1. Go ahead and spawn in `START`
-2. Stand on one of "spawn pads" located on the left/right isles.
-
 ## Crash on joining a server/sector
 
 Lower the graphics settings to the bottom & try again,
