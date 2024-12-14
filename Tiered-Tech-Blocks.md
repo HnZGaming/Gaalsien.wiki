@@ -26,6 +26,8 @@ You can obtain Tech comps in various ways as follows:
 |Beating bosses|△|
 |Assembling|△|
 
+Note that exo tech components cannot be assembled.
+
 ## Login Bonus
 
 You'll get to acquire tech comps every day, by typing `!v` in chat.
