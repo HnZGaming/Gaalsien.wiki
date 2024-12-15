@@ -26,6 +26,7 @@ If that didn't work:
 3. [Make sure Steam is set to allow downloads during gameplay](https://i.imgur.com/ew5m6jP.png)
 4. [Change Steam Download Region](https://i.imgur.com/mCSUqgv.png)
 5. [Clear download cache](https://help.steampowered.com/en/faqs/view/6AD7-820D-8BE5-E51F)
+5. Clear mods: delete `workshop` folder in `C:\Program Files (x86)\Steam\steamapps`
 6. [Verify Integrity of Game Files](https://i.imgur.com/rwydlBp.png)
 7. [Log out of Steam using "Change Account"](https://i.imgur.com/EotNoOi.png) then completely quit Steam before logging back in
 
