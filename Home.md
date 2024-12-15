@@ -35,10 +35,10 @@ We have the survival world and creative world.
 
 |Name|IP|Description|Password|
 |---|---|---|---|
-|Lobby|[steam://connect/51.79.231.49:27016](steam://connect/51.79.231.49:27016)|Nexus lobby||
-|Main|[steam://connect/51.79.231.49:27017](steam://connect/51.79.231.49:27016)|Peaceful world||
-|Creative|[steam://connect/51.79.231.49:27018](steam://connect/51.79.231.49:27017)|Creative world|`hnz`|
-|PvP/Boss|[steam://connect/51.79.231.49:27019](steam://connect/51.79.231.49:27019)|Lawless world||
+|Lobby|[steam://connect/slserver.ddnsfree.com:27016](steam://connect/51.79.231.49:27016)|Nexus lobby||
+|Main|[steam://connect/slserver.ddnsfree.com:27017](steam://connect/51.79.231.49:27016)|Peaceful world||
+|Creative|[steam://connect/slserver.ddnsfree.com:27018](steam://connect/51.79.231.49:27017)|Creative world|`hnz`|
+|PvP/Boss|[steam://connect/slserver.ddnsfree.com:27019](steam://connect/51.79.231.49:27019)|Lawless world||
 
 * The creative server wipes everyday.
 * Type `!nexus lobby` to enter the lobby server from any other servers.
