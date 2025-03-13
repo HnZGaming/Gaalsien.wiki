@@ -16,36 +16,6 @@ Tiered blocks allow you to get more works done in the limited resource cap of th
 
 For exact numbers, see the [official spreadsheet](https://docs.google.com/spreadsheets/d/14hLLvhF2oVzO1EIZHHXmrlTfVTLQ1cb4-OL7TH3pd_U/edit#gid=0).
 
-You can obtain Tech comps in various ways as follows:
+## How to obtain Techs
 
-|Method|Difficulty|
-|---|:---:|
-|Login bonus|◎|
-|Trading with NPC|o|
-|Looting NPC|△|
-|Beating bosses|△|
-|Assembling|△|
-
-Note that exo tech components cannot be assembled.
-
-## Login Bonus
-
-You'll get to acquire tech comps every day, by typing `!v` in chat.
-
-## Trading with NPC
-
-NPC trading stations will offer tech comps in exchange for Space Credit.
-
-## Looting NPC
-
-Various hostility of NPC ships spawn around players, which are free to loot as long as you can.
-
-## Bosses
-
-Bosses possess some significant number of tech comps.
-
-|Tier|Faction Tag(s)|Location|
-|---|---|---|
-|Common|NORKS|Planets|
-|Rare|PEAVERS|Space|
-|Exotic|PORKS|Deep Space|
+You can obtain techs by beating Orks and summoning the merchants.
