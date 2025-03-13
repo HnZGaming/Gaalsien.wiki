@@ -29,63 +29,49 @@ We're here to enjoy building and surviving, a little bit of pew pew too.
 
 Don't miss out! Join our [Discord](https://discord.gg/up8hPVXQUJ) now :)
 
-# Servers
+# About this Wiki
 
-We have the survival world and creative world.
+Please go over the pages in the side menu and if you need any help, feel free to talk to the admins in the `#moderation` channel on Discord.
 
-|Name|IP|Description|Password|
+# Wipe Info
+
+|Next Wipe|Last Wipe|Lastx2 Wipe|Lastx3 Wipe|
+|--:|--:|--:|--:|
+|No ETA|2025.03.14|2024.11.25|2024.10.3|
+
+# Moderation
+
+Following actions are subject to immediate prosecution:
+
+* PvP outside [designated area](https://github.com/HnZGaming/Gaalsien/wiki/PvE-&-PvP)
+* Stealing other players' asset
+* Spawn-killing new players
+
+Connect with admins in the `#moderation` channal on Discord for bug reports, feature requests or anything that came to your mind to make HNZ even better place.
+
+# Mod List
+
+https://docs.google.com/spreadsheets/d/1SxTYQX7LOKmg-v5P3veHdr4vB0pfMTxLBEqr3bw4SyA/edit?usp=sharing
+
+# Server List
+
+|Name|Address|Description|Password|
 |---|---|---|---|
 |Lobby|[steam://connect/hnz.ddnsfree.com:27016](steam://connect/51.79.231.49:27016)|Nexus lobby||
 |Main|[steam://connect/hnz.ddnsfree.com:27017](steam://connect/51.79.231.49:27016)|Peaceful world||
+|PvP|[steam://connect/hnz.ddnsfree.com:27019](steam://connect/51.79.231.49:27019)|Lawless world||
 |Creative|[steam://connect/hnz.ddnsfree.com:27018](steam://connect/51.79.231.49:27017)|Creative world|`hnz`|
-|PvP/Boss|[steam://connect/hnz.ddnsfree.com:27019](steam://connect/51.79.231.49:27019)|Lawless world||
+
+# Server Health
+
+Click the image below to watch the live server health dashboard:
+
+[![](https://i.imgur.com/MSRC5zX.png)](https://hnz.ngrok.app/public-dashboards/863da0b6ef5c4ba99f610736315815b2?orgId=1)
 
 * The creative server wipes everyday.
 * Type `!nexus lobby` to enter the lobby server from any other servers.
 * To minimize the loading time on transportation, install [Seamless client plugin](https://gridwerksgaming.com/seamless).
 
-# Wipe Info
+---
 
-Latest mods/configs: https://docs.google.com/spreadsheets/d/1SxTYQX7LOKmg-v5P3veHdr4vB0pfMTxLBEqr3bw4SyA/edit?usp=sharing
-
-|Next Wipe|Last Wipe|Last Last Wipe|Last Last Last Wipe|
-|--:|--:|--:|--:|
-|No ETA|2024.11.25|2024.10.3|2024.8.1|
-
-# Important Notice
-
-* You cannot build underground.
-* There are block limits; [see the list](https://github.com/HnZGaming/Gaalsien/wiki/Building-Limits).
-* Large ships are subject to relative max speed limit.
-
-# Notable Mods
-
-|Name|Description|
-|---|---|
-|[Faction Safe Zones](https://steamcommunity.com/sharedfiles/filedetails/?id=1507368483)|Protects your base from NPC/players when you're offline.|
-|[Build and Repair Systems](https://steamcommunity.com/workshop/filedetails/?id=2111073562)|Allows your grid to build & repair itself automatically.|
-|[Instant Projector](https://steamcommunity.com/workshop/filedetails/?id=2096677783)|Allows you to insta-build a complete grid from components.|
-|[Tiered Tech Blocks](https://steamcommunity.com/workshop/filedetails/?id=1682499145)|Makes your blocks perform better in exchange for rare components.|
-|[Relative Top Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1359618037)|Allows lightweight grids to go fast, otherwise slow.|
-
-# Moderation
-
-For feature requests or anything related to moderation, ping us in `#moderation` channal on discord.
-
-Following actions are subject to punishment:
-
-* Manipulating assets of random players
-* Spawn-killing new players
-* PvP outside [PvP rules](https://github.com/HnZGaming/Gaalsien/wiki/PvE-&-PvP)
-
-# Backup & Reimbursement
-
-Moved to [Page](https://github.com/HnZGaming/Gaalsien/wiki/Backup-&-Reimbursement).
-
-# Server Health
-
-We work hard to keep the server playable. Click the image below:
-
-[![](https://i.imgur.com/MSRC5zX.png)](https://hnz.ngrok.app/public-dashboards/863da0b6ef5c4ba99f610736315815b2?orgId=1)
-
-For more information & rules, browse other pages from the right hand side menu.
+Please go over the pages in the side menu and if you need any help, feel free to talk to the admins in the `#moderation` channel on Discord.
