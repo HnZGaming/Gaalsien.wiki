@@ -1,22 +1,24 @@
 # Backup & Reimbursement
 
+Players can request backup and reimbursement of lost assets under the following conditions:
+
 Things in the game are backed up in the disk and can be retrieved for later rollbacks, as follows:
 
-|Subject|Backup Interval|Storage Duration|Retrieval|
-|:--|:--|:--|:--|
-|World data|Every 30 minutes|7 days|Server crash rollback|
-|Player grids|Every 3 hours|2 days|Player request|
-
-Player assets may be retrieved from the backup upon request, under the following conditions:
-
-|Cause|Reimbursement|Examples|
+|Cause|Availability|Occurrance examples|
 |:--|:--:|:--|
 |Admin error|o|Erratic cleanup logic|
 |Game error|o|Grids slipping through voxels|
 |Player error\*|x|Player action, command, client network issues|
 |"Harsh reality"\*|x|Server crash, server sim/network issues, "feature" bugs|
 
-Note that admin team can decline player requests for any reasons that are not listed here, but such cases will be documented and shared to the community.
+\* -- detail explanation below.
+
+Note that we can't retrieve what's not backed up; the backup cycle is as follows:
+
+|Subject|Backup Interval|Storage Duration|
+|:--|:--|:--|
+|Player grids|Every 3 hours|2 days|
+|World data|Every 30 minutes|7 days|
 
 ## Player Errors
 
