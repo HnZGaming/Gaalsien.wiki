@@ -31,7 +31,7 @@ Don't miss out! Join our [Discord](https://discord.gg/up8hPVXQUJ) now :)
 
 # About this Wiki
 
-Please go over the pages in the side menu and if you need any help, feel free to talk to the admins in the `#moderation` channel on Discord.
+Please go over the pages in the side menu. If you need any help, feel free to talk to the admins in the `#moderation` channel on Discord.
 
 # Wipe Info
 
@@ -74,4 +74,4 @@ Click the image below to watch the live server health dashboard:
 
 ---
 
-Please go over the pages in the side menu and if you need any help, feel free to talk to the admins in the `#moderation` channel on Discord.
+Please go over the pages in the side menu. If you need any help, feel free to talk to the admins in the `#moderation` channel on Discord.
