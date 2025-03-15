@@ -11,7 +11,9 @@
 - POIs spawn a Merchant station when reclaimed, which sells Tech comps
 - The more POIs you reclaim, the stronger the guardian Orks become
 
-Note that the Merchant stores are the only source of Tech comps in this season, other than `!v`.
+Notes:
+- Merchant stores are the only source of Tech comps in this season, other than `!v`.
+- Planetary Orks are marginally easier.
 
 ## Breaking Changes
 
