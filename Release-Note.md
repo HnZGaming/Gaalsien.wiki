@@ -5,11 +5,11 @@
 ![image](https://github.com/user-attachments/assets/9b879922-b332-4534-bd15-af2ba84e6281)
 ![image](https://github.com/user-attachments/assets/8c2473da-daf5-481f-88f5-30057b54e08e)
 
-- Season is over when all the POIs are reclaimed (i.e. Peacemeter reaches 100%)
-- POIs are guarded by Orks
-- POIs are distributed in the open space, as well as on planets
-- POIs spawn a Merchant station when reclaimed, which sells Tech comps
-- The more POIs you reclaim, the stronger the guardian Orks become
+- Season is over when all the POIs are reclaimed (i.e. Peacemeter reaches 100%).
+- POIs are guarded by Orks.
+- POIs are distributed in the open space, as well as on planets.
+- POIs spawn a Merchant station when reclaimed, which sells Tech comps.
+- The more POIs you reclaim, the stronger the guardian Orks become.
 
 Notes:
 - Merchant stores are the only source of Tech comps in this season, other than `!v`.
@@ -20,9 +20,9 @@ Notes:
 ### Tiered Tech Blocks
 
 Techs can only be obtained at Merchant stores and `!v`.
-- Not craftable with assemblers
-- Not looted from NPC grids
-- Not sold at vanilla economy NPC stations
+- Not craftable with assemblers.
+- Not looted from NPC grids.
+- Not sold at vanilla economy NPC stations.
 
 ### Arynx Weapon Blocks
 
@@ -34,7 +34,7 @@ Following components can only be assembled on the surface of Alien Planet:
 Note that you can still see them in the assembler UI but the production won't complete outside Alien Planet.
 
 ### Bosses
-Bosses are replaced with guardian Orks
+Bosses are replaced with guardian Orks.
 
 ### Planets
 
