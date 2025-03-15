@@ -1,0 +1,44 @@
+# 2025.03.15 Wipe
+
+## Progressive System
+
+![image](https://github.com/user-attachments/assets/9b879922-b332-4534-bd15-af2ba84e6281)
+![image](https://github.com/user-attachments/assets/8c2473da-daf5-481f-88f5-30057b54e08e)
+
+- Season is over when all the POIs are reclaimed (i.e. Peacemeter reaches 100%)
+- POIs are guarded by Orks
+- POIs are distributed in the open space, as well as on planets
+- POIs spawn a Merchant station when reclaimed, which sells Tech comps
+- The more POIs you reclaim, the stronger the guardian Orks become
+
+Note that the Merchant stores are the only source of Tech comps in this season.
+
+## Breaking Changes
+
+### Tiered Tech Blocks
+
+Techs can only be obtained at Merchant stores
+- Not craftable with assemblers
+- Not looted from NPC grids
+- Not sold at vanilla economy NPC stations
+
+### Arynx Weapon Blocks
+
+Following components can only be assembled on the surface of Alien Planet:
+- Electromagnet
+- Military Plate
+- Supercharger
+
+### Bosses
+Bosses are replaced with guardian Orks
+
+### Planets
+
+No modded planets exist in this season. Following planets have been removed:
+- Komorebi
+- Satreus
+- Kimi & Qun
+
+### PVP Sector
+
+Moved from Komorebi to Alien Planet & Titan.
