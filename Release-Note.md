@@ -11,13 +11,13 @@
 - POIs spawn a Merchant station when reclaimed, which sells Tech comps
 - The more POIs you reclaim, the stronger the guardian Orks become
 
-Note that the Merchant stores are the only source of Tech comps in this season.
+Note that the Merchant stores are the only source of Tech comps in this season, other than `!v`.
 
 ## Breaking Changes
 
 ### Tiered Tech Blocks
 
-Techs can only be obtained at Merchant stores
+Techs can only be obtained at Merchant stores and `!v`.
 - Not craftable with assemblers
 - Not looted from NPC grids
 - Not sold at vanilla economy NPC stations
