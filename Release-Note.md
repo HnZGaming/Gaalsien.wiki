@@ -13,6 +13,7 @@
 
 Notes:
 - Merchant stores are the only source of Tech comps in this season, other than `!v`.
+- Merchant stores refresh like vanilla economy NPC stores.
 - Planetary Orks are marginally easier.
 
 ## Breaking Changes
