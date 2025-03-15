@@ -29,6 +29,8 @@ Following components can only be assembled on the surface of Alien Planet:
 - Military Plate
 - Supercharger
 
+Note that you would still see the option in assembler UI but you can't craft them outside Alien Planet.
+
 ### Bosses
 Bosses are replaced with guardian Orks
 
