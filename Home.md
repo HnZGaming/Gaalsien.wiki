@@ -39,6 +39,8 @@ Please go over the pages in the side menu. If you need any help, feel free to ta
 |--:|--:|--:|--:|
 |No ETA|2025.03.14|2024.11.25|2024.10.3|
 
+[Release note](https://github.com/HnZGaming/Gaalsien/wiki/Wipe-Info)
+
 # Moderation
 
 Following actions are subject to immediate prosecution:
