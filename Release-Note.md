@@ -27,6 +27,8 @@ Techs can only be obtained at Merchant stores and `!v`.
 
 ### Arynx Weapon Blocks
 
+Tech component requirement is replaced with Military Plates.
+
 Following components can only be assembled on the surface of Alien Planet:
 - Electromagnet
 - Military Plate
