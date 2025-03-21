@@ -15,3 +15,7 @@ In case you want to edit `Deff Ship`:
 5. Press `Ctrl + C` to copy the prefab into the clipboard
 6. In `F11` menu, press `Export clipboard to file` button
 7. Submit the file to the organizer
+
+## Editing behaviors
+
+TBD
