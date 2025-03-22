@@ -16,6 +16,10 @@ Notes:
 - Merchant stores refresh like vanilla economy NPC stores.
 - Planetary Orks are marginally easier.
 
+### How to reclaim POIs
+
+As you approach one, Orks will spawn at the origin of the POI and begin to chase you down. Multiple Orks may spawn, depending on the progression state. Orks will be tagged as "defeated" once all of their remote and control blocks are destroyed or taken over, which will allow Merchants to spawn in the POI. 
+
 ## Breaking Changes
 
 ### Tiered Tech Blocks
