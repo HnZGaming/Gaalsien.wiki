@@ -52,4 +52,5 @@ No modded planets exist in this season. Following planets have been removed:
 
 ### PVP Sector
 
-Moved from Komorebi to Alien Planet & Titan.
+- As Komorebi is removed, the sector has moved to Alien Planet & Titan.
+- Static Drill block has been removed.
