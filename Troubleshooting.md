@@ -6,7 +6,11 @@
 
 ## Crash on joining a server/sector
 
-Lower the graphics settings to the bottom & try again,
+Lower the graphics settings to the bottom & try again
+
+## "Lost connection to the host"
+
+Reboot Steam.
 
 ## "Server is not responding"
 
