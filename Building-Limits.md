@@ -12,7 +12,7 @@ You can only build certain blocks to certain numbers, so that everyone gets to p
 |Welders|All Welders|10|10|
 |Grinders|All Grinders|10|10|
 |Drills|All Drills|12|12|
-|BARS|All Build-And-Repair-System Blocks|1|1|
+|BARS|All Build-And-Repair-System Blocks|2|2|
 |Gas Tanks|All Gas Tanks|-|16|
 |Reactors|All Reactors|-|10|
 |Batteries|All Batteries|-|36|
@@ -21,7 +21,7 @@ You can only build certain blocks to certain numbers, so that everyone gets to p
 |Weapons|Any weapons|-|25|
 |Homing missile weapons|Missile turrets etc|-|5|
 
-* Programmable blocks will "overheat" if the computation takes 0.35ms per frame.
+* Programmable blocks will "overheat" if the computation takes 0.4ms per frame.
 * Type `!blocklimit mylimit` to see your status.
 
 (\*1): Subparts have additional conditions due to the game's physics performance issue:
