@@ -10,7 +10,9 @@ Lower the graphics settings to the bottom & try again
 
 ## "Lost connection to the host"
 
-Reboot Steam.
+- Reboot Steam.
+- Reboot PC.
+- Make sure your computer's clock is up to date.
 
 ## "Server is not responding"
 
