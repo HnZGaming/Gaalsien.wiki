@@ -30,7 +30,25 @@ It is strongly recommended that you empty out the grid's inventories beforehand 
 Command will attempt to process every other grid connected to the subject grid.
 Make sure that your grid is neither connected to other grids via connector blocks nor merge blocks.
 
-## Chat Commands
+## Racing
+
+[Command list in code](https://github.com/HnZGaming/TorchRacing/blob/main/TorchRacing/TorchRacing/RacingCommandModule.cs)
+|Command|Parameters|Description|
+|:--|:--|:--|
+|`!race commands`||Show the list of all available commands|
+|`!race createtrack`|Race ID (text)|Create/register a new race track|
+|`!race deletetrack`||Delete/unregister a race track|
+|`!race addcp`|Radius (number)<br>Use SafeZone or not (boolean)|Add a new checkpoint to the track at the current player position|
+|`!race replacecp`|Checkpoint index (number)<br>Radius (number)<br>Use SafeZone or not (boolean)|Replace the current checkpoint's position|
+|`!race deletecp`||Delete the current checkpoint in the current track|
+|`!race deleteallcp`||Delete all the checkpoints in the current track|
+|`!race showallcp`||Show all the checkpoints in the current track|
+|`!race join`|Race ID (text)|Join a race|
+|`!race exit`||Exit the race|
+|`!race start`|Lap count (number)|Start a race on the current track|
+|`!race reset`||Reset the current race|
+
+## Other Chat Commands
 
 |Command|Description|
 |---|---|
