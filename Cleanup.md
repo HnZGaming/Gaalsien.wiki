@@ -27,5 +27,5 @@ Note that grids that meet the cleanup conditions above will not be subject of re
 
 ## Voxel/Terrain/Ores
 
-* Resets every Friday. 
+* ~~Resets every Friday.~~ Currently experimenting with no-voxel-reset operation
 * Asteroid and ore distribution will not change.
