@@ -64,6 +64,9 @@ https://docs.google.com/spreadsheets/d/1SxTYQX7LOKmg-v5P3veHdr4vB0pfMTxLBEqr3bw4
 |PvP|[steam://connect/hnz.ddnsfree.com:27019](steam://connect/51.79.231.49:27019)|Lawless world||
 |Creative|[steam://connect/hnz.ddnsfree.com:27018](steam://connect/51.79.231.49:27017)|Creative world|`hnz`|
 
+# Server Spec
+<img width="725" height="336" alt="image" src="https://github.com/user-attachments/assets/8eb7bfd4-b92b-48e7-8e81-bc29ece8b8cf" />
+
 # Server Health
 
 Click the image below to watch the live server health dashboard:
