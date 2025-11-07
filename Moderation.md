@@ -8,7 +8,8 @@ This page is for admins/moderators to learn some critical game moderation work.
 4. Open the config file at `$TORCH/Instance/Saves/$SESSION/Sandbox_config.sbc`. (\*3)
 5. Edit `<Mods>` array in XML. 
 6. Optional: Commit the change to Git. (\*4)
-7. Press "Start" button on the Torch app window.
+7. Press "Start" button on the Torch app window. The app will reboot.
+8. Confirm that your changes are applied in the "Mods" tab on the Torch app window.
 
 - \*1 -- In HNZ setup, "Close" button would auto-restart the app. This would make it difficult for you to apply changes in files, because game would overwrite them upon saving, then immediately load them upon starting.
 - \*2 -- The "Mods" tab in Torch app window would only work after opening the app before starting the instance. In HNZ setup, this tab is irrelevant because Torch apps are configured to auto-restart and skip past that time frame in 5 second or less. 
