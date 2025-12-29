@@ -33,14 +33,6 @@ Don't miss out! Join our [Discord](https://discord.gg/up8hPVXQUJ) now :)
 
 Please go over the pages in the side menu. If you need any help, feel free to talk to the admins in the `#moderation` channel on Discord.
 
-# Wipe Info
-
-|Next Wipe|Last Wipe|Lastx2 Wipe|Lastx3 Wipe|
-|--:|--:|--:|--:|
-|No ETA|2025.12.22|2025.07.06|2025.05.16|
-
-[Release note](https://github.com/HnZGaming/Gaalsien/wiki/Wipe-Info)
-
 # Moderation
 
 Following actions are subject to immediate prosecution:
