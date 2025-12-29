@@ -37,7 +37,7 @@ Please go over the pages in the side menu. If you need any help, feel free to ta
 
 |Next Wipe|Last Wipe|Lastx2 Wipe|Lastx3 Wipe|
 |--:|--:|--:|--:|
-|No ETA|2025.07.06|2025.05.16|2025.03.14|
+|No ETA|2025.12.22|2025.07.06|2025.05.16|
 
 [Release note](https://github.com/HnZGaming/Gaalsien/wiki/Wipe-Info)
 
