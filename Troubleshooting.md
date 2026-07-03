@@ -13,12 +13,14 @@ Lower the graphics settings to the bottom & try again
 - Reboot Steam.
 - Reboot PC.
 - Make sure your computer's clock is up to date.
+- Try VPN or your phone's tethering network.
 
 ## "Server is not responding"
 
-Give it 15 minutes of idle time then try reconnecting. Steam auth will invalidate your login status by then.
+1. Try VPN or your phone's tethering network.
+2. Give it 15 minutes of idle time then try reconnecting. Steam auth will invalidate your login status by then.
 
-If that didn't work, apply this client-side fix:
+If none of that worked, apply this client-side fix:
 https://wiki.sigmadraconis.games/en/support (find "Space Engineers Known Connection Bugs")
 
 or
