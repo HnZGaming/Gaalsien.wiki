@@ -63,7 +63,7 @@ https://docs.google.com/spreadsheets/d/1SxTYQX7LOKmg-v5P3veHdr4vB0pfMTxLBEqr3bw4
 
 Click the image below to watch the live server health dashboard:
 
-[![](https://i.imgur.com/MSRC5zX.png)](https://hnz.ngrok.app/public-dashboards/863da0b6ef5c4ba99f610736315815b2?orgId=1)
+[![](https://i.imgur.com/MSRC5zX.png)](http://localhost:3000/public-dashboards/ddb5c8bbf8784be389196302e361efab)
 
 * The creative server wipes everyday.
 * Type `!nexus lobby` to enter the lobby server from any other servers.
